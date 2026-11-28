@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOWLODER - Barbería</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="navbar">
+    <a href="#inicio" id="logo">SOWLODER</a>
+    <div id="navbar-right">
+      <a class="active" href="#inicio">INICIO</a>
+      <a href="#servicios">SERVICIOS</a>
+      <a href="https://www.instagram.com/gomez_cdsf/" target="_blank">Instagram</a>
+    </div>
+  </div>
+
+  <header id="inicio">
+    <div class="header-contenido">
+      <h1 class="titulo1">SOWLODER</h1>
+      <div class="contenedor-principal">
+        <p>
+          Sowloder es el nombre de mi barbería, llevo 1 año cortando y me quiero priorizar y mejorar en esto. 
+          Mi idea es hacer buenos fades, degradé prolijo, cuidado de simetría, líneas y terminaciones, para que el resultado resalte y se note.
+        </p>
+        <p>
+          Mi enfoque es simple: detalles, higiene y constancia, para que cada cliente se vea mejor que ayer. 
+          Reservá tu turno y llevate un corte premium 🚀 Estamos en Santa Fe, Laguna Paiva.
+        </p>
+      </div>
+      <!-- From Uiverse.io by SujitAdroja --> 
+      <a href="https://wa.me/3425957797" target="_blank">
+        <button class="btn">Turnos</button>
+      </a>
+    </div>
+  </header>
+
+  <!-- Slideshow container -->
+  <div class="slideshow-container">
+    <div class="mySlides fade">
+      <div class="numbertext">1 / 3</div>
+      <img src="img5.jpg" style="width:100%">
+      <div class="text">Fades & Degradés</div>
+    </div>
+  
+    <div class="mySlides fade">
+      <div class="numbertext">2 / 3</div>
+      <img src="img2.jpg" style="width:100%">
+      <div class="text">Terminaciones prolijas</div>
+    </div>
+  
+    <div class="mySlides fade">
+      <div class="numbertext">3 / 3</div>
+      <img src="img4.jpg" style="width:100%">
+      <div class="text">Estilo Sowloder</div>
+    </div>
+  
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+  </div>
+  <br>
+  
+  <div style="text-align:center">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+  </div>
+
+  <!-- Apartado de servicios acomodado -->
+  <section id="servicios" class="seccion-servicios">
+    <h2 class="titulo-seccion">Nuestros Servicios</h2>
+    <ul class="servicios">
+      <li>Degradés prolijos</li>
+      <li>Cuidados y comodidad hacia el cliente</li>
+      <li>Limpieza facial</li>
+      <li>Diseño de color</li>
+      <li>Servicios y atención personalizada</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-contenido">
+      <h3>SOWLODER BARBERÍA</h3>
+      <p>Laguna Paiva, Santa Fe, Argentina</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/gomez_cdsf/" target="_blank">Instagram</a> | 
+        <a href="https://wa.me/3425957797" target="_blank">WhatsApp Turnos</a>
+      </div>
+      <p class="copyright">&copy; 2026 Sowloder. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+<script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides() {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}
+  slides[slideIndex-1].style.display = "block";
+  setTimeout(showSlides, 2000);
+}
+
+window.onscroll = function() {scrollFunction()};
+
+function scrollFunction() {
+  if (document.body.scrollTop > 80 || document.documentElement.scrollTop > 80) {
+    document.getElementById("navbar").style.padding = "20px 10px";
+    document.getElementById("logo").style.fontSize = "25px";
+  } else {
+    document.getElementById("navbar").style.padding = "50px 10px";
+    document.getElementById("logo").style.fontSize = "35px";
+  }
+}
+</script>
+
+</body>
+</html>
